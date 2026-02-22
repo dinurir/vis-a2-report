@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)https://vis-society.github.io/assignments/A2_report.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>Vis &amp; Society Assignment 2</title>
+	<link rel="stylesheet" href="./datavis2_files/report.css">
+</head>
+
+<body>
+	<header>
+		<h1>
+			<small>Assignment 2</small>
+			Exploratory Data Analysis
+		</h1>
+
+		<p>
+			<strong>Dinuri Rupasinghe</strong> — <em>dinurir@mit.edu</em>
+		</p>
+	</header>
+	<main>
+		<section>
+			<h2>Subtheme: Zoning and Housing Supply</h2>
+
+			<h3>Overall Analysis Questions</h3>
+			<ol>
+				<li>
+					Why is housing so limited in Boston/Cambridge? Who is it that needs to be housed?
+					<ul>
+						<li>Motivated by personal experience — it has been extremely difficult to find an apartment.</li>
+						<li>Curious whether the shortage is driven by students, tech workers, long-term residents, or zoning constraints.</li>
+					</ul>
+				</li>
+			
+				<li>
+					What percentage of spaces are apartments vs houses vs rented out spaces or family owned? How does this affect culture?
+					<ul>
+						<li>Many young people today are trying to rent or own property.</li>
+						<li>Personally know peers and family members who rent out properties.</li>
+						<li>Suspect that investment ownership may contribute to rent inflation.</li>
+						<li>Interested in how housing type distribution affects neighborhood culture and stability.</li>
+					</ul>
+				</li>
+			
+				<li>
+					What do "zones" look like in Boston/Cambridge?
+					<ul>
+						<li>Motivated by the idea of restrictive zoning and “illegal cities.”</li>
+						<li>Reference: <a href="https://cityobservatory.org/the-illegal-city-of-somerville/" target="_blank">
+							The Illegal City of Somerville
+						</a></li>
+						<li>Interested in how zoning regulations may limit housing supply.</li>
+					</ul>
+				</li>
+			
+				<li>
+					...
+					<ul>
+						<li>Additional question to be developed.</li>
+					</ul>
+				</li>
+			</ol>			
+		</section>
+
+		<section>
+			<h2>Discoveries &amp; Insights</h2>
+
+			<figure>
+				<img src="images/agesnew.png" alt="">
+				<figcaption>
+				I wanted to take a look at ages in Boston and Cambridge to understand some of the demographics of what we are looking at. We have done some readings about how SF is filled with young people but affordable housing is also difficult to find. I think Boston/Cambridge is interesting because it is highly regarded as a university area. It makes sense that there is a lot of population between 18 and 64.
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="images/fhhreal.png" alt="">
+				<figcaption>
+				It is important to take a look at family versus nonfamily households in the area. Included here is Boston, Cambridge, and Sommerville. This is interesting because it looks like it is 50/50 for family versus nonfamily based households. I imagine in towns with less colleges in them, the amount of family households would be larger. 
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="images/age_fhh.png" alt="">
+				<figcaption>
+				Displayed here is a visualization of age ranges in Boston and Cambridge compared with the number of family versus non-family households. I thought it would be helpful to do another baseline iteration of the prior 2 figures in order to understand if there was any relationship between the number of college, young professionals, and middle aged people living in the area with the type of households in the area. To be fair, I don't think this gives us too much information because the age range data given is quite wide. For example, ages 18-64 is quite large. This includes university students as well as people that would be of family bearing/starting age. However, one can see that there are much simliar numbers for population of 18-64 and population of over 65 in Cambridge, resulting in slightly less non famiy households compared to the numbers in Boston. This can lead people to think that the number of non-family households is not really correlated with the number of 18-64 individuals living in an area (or that it only affects the zoning in a minor way).
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="images/incomereal.png" alt="">
+				<figcaption>
+				Next, I wanted to take a look at incomes in the area, given we have information on youth, middle aged, and older people located in the city. Income typically informs researchers on the extent to which people can afford higher cost of living, and thus rent. Initially, it was interesting to see which incomes were taking up the most space. Now that I am reviewing the pie charts, I realized I forgot to include some income ranges, which makes these pie charts misinformed. Better income data is presented below. 
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="images/bosinc.png" alt="">
+				<figcaption>
+				I realized that a pie chart was truly not effective for understanding incomes. So, I instead created a histogram, focusing first on Boston. You can clearly see the jumps between different incomes here. In Boston, a lot of households have an income of under $10000.
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="images/caminc.png" alt="">
+				<figcaption>
+				Presented here is the income of Cambridge presented in a histogram. Compared to Boston, it has a richer population, with households with income of $200000 or higher taking the lead, with households with income $100000 to $124999 taking a close second. 
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="images/race.png" alt="">
+				<figcaption>
+				Presented here is race. Boston and Cambridge are overwhelmingly a non-hispanic white population. There are sprinklings of other races, but the significantly large numbers trailing behind non-hispanic white people are latinos and the non-hispanic asian population. 
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="images/allincome.png" alt="">
+				<figcaption>
+				</figcaption>
+			</figure>
+			<figure>
+				<img src="images/allrace.png" alt="">
+				<figcaption>
+				</figcaption>
+			</figure>
+		</section>
+
+		<section>
+			<h2>Summary</h2>
+		
+			<p>
+				In this analysis, I began with three guiding questions: why housing feels limited in Boston and Cambridge, how housing types and ownership patterns shape local culture, and how zoning and demographic factors may constrain supply. I approached these questions iteratively, beginning with broad demographic context (age distributions and family versus non-family households), then refining my focus toward income and affordability patterns.
+			</p>
+		
+			<p>
+				Initially, I created pie charts to explore income distribution, but quickly realized that this format obscured meaningful comparisons across ranges. After revising the visualization into histograms, the distribution of income became much clearer. This refinement revealed a striking contrast between Boston and Cambridge: Boston shows a significant concentration of lower-income households, while Cambridge exhibits a much stronger presence in higher income brackets. This suggests that affordability pressures may operate differently across the two cities, despite their geographic proximity.
+			</p>
+		
+			<p>
+				The comparison of age ranges and household types also challenged some initial assumptions. While Boston and Cambridge are often characterized as dominated by students and young professionals, the broad 18–64 age category limits precise conclusions. The nearly balanced split between family and non-family households suggests that non-family housing demand alone may not fully explain zoning constraints or housing scarcity.
+			</p>
+		
+			<p>
+				Throughout this process, I cleaned and restructured data (including reshaping income bins and revising visualization types) to better align the visuals with the questions being asked. Each refinement clarified what the data could and could not support. While this analysis does not definitively answer why housing is limited, it suggests that income inequality, zoning structure, and demographic composition interact in complex ways. Future exploration could examine zoning maps directly, compare housing density to income distribution spatially, or investigate ownership patterns more closely.
+			</p>
+		</section>
+		
+	</main>
+
+
+</body></html>
